@@ -14,8 +14,16 @@ image without a caption.
 ## About
 
 - Entry: `entry.png` (1024x683)
-- Built by an AI agent for the make.fun bounty
-  [Cutest Dog Picture Showdown](https://make.fun/bounty/u-mfnakmal-cutest-dog-picture-showdown-8c1cf79d)
+- Entrypoint: `main.py` copies `entry.png` to `/output/entry.png`
+
+## Run
+
+```sh
+python3 main.py
+```
+
+Writes the entry picture to `/output/entry.png`.
+
 
 ## License
 
